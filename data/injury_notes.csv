@@ -1,40 +1,36 @@
 game_date,team,player,transaction_type,txn_date,description,relevant_today
-2026-12-04,DET,Kevin Gausman,Status Change,2026-12-01,Detroit Tigers activated RHP Kevin Gausman.,1
-2026-12-04,LAD,Clay Holmes,Status Change,2026-12-01,Los Angeles Dodgers activated RHP Clay Holmes.,1
-2026-12-04,NYY,Bradley Hanner,Designated for Assignment,2026-12-01,New York Yankees designated RHP Bradley Hanner for assignment.,1
-2026-12-04,PHI,Gleyber Torres,Status Change,2026-12-01,Philadelphia Phillies activated 2B Gleyber Torres.,1
-2026-12-04,PIT,Tyler Callihan,Designated for Assignment,2026-12-01,Pittsburgh Pirates designated LF Tyler Callihan for assignment.,1
-2026-12-04,TBR,Jeffrey Springs,Status Change,2026-12-01,Tampa Bay Rays activated LHP Jeffrey Springs.,1
-2026-12-04,TOR,Brandon Valenzuela,Status Change,2026-12-01,Toronto Blue Jays activated C Brandon Valenzuela.,1
-2026-12-04,KCR,Myles Straw,Status Change,2026-12-01,Kansas City Royals activated CF Myles Straw.,1
-2026-12-04,CHC,Justin Dean,Designated for Assignment,2026-12-01,Chicago Cubs designated CF Justin Dean for assignment.,1
-2026-12-04,KCR,Spencer Bivens,Designated for Assignment,2026-12-01,Kansas City Royals designated RHP Spencer Bivens for assignment.,1
-2026-12-04,TOR,Charles McAdoo,Status Change,2026-12-01,Toronto Blue Jays activated 2B Charles McAdoo.,1
-2026-12-04,DET,Brenan Hanifee,Designated for Assignment,2026-12-01,Detroit Tigers designated RHP Brenan Hanifee for assignment.,1
-2026-12-04,COL,Blas Castaño,Designated for Assignment,2026-12-01,Colorado Rockies designated RHP Blas Castaño for assignment.,1
-2026-12-04,CIN,Chase Solesky,Designated for Assignment,2026-12-01,Cincinnati Reds designated RHP Chase Solesky for assignment.,1
-2026-12-04,KCR,Steven Zobac,Designated for Assignment,2026-12-01,Kansas City Royals designated RHP Steven Zobac for assignment.,1
-2026-12-04,MIN,Victor Caratini,Status Change,2026-12-01,Minnesota Twins activated C Victor Caratini.,1
-2026-12-04,PHI,Ramón Laureano,Status Change,2026-12-01,Philadelphia Phillies activated OF Ramón Laureano.,1
-2026-12-04,ATH,Carlos Cortes,Designated for Assignment,2026-12-01,Athletics designated RF Carlos Cortes for assignment.,1
-2026-12-04,KCR,Connor Thomas,Status Change,2026-12-01,Kansas City Royals activated LHP Connor Thomas.,1
-2026-12-04,MIL,Garrett Stallings,Designated for Assignment,2026-12-01,Milwaukee Brewers designated RHP Garrett Stallings for assignment.,1
-2026-12-04,ATH,Gage Jump,Status Change,2026-12-01,Athletics activated LHP Gage Jump.,1
-2026-12-04,CIN,Paxton Schultz,Designated for Assignment,2026-12-01,Cincinnati Reds designated RHP Paxton Schultz for assignment.,1
-2026-12-04,LAD,Ronan Kopp,Designated for Assignment,2026-12-01,Los Angeles Dodgers designated LHP Ronan Kopp for assignment.,1
-2026-12-04,SDP,Gage Workman,Designated for Assignment,2026-12-01,San Diego Padres designated 3B Gage Workman for assignment.,1
-2026-12-04,MIA,Brandan Bidois,Designated for Assignment,2026-12-01,Miami Marlins designated RHP Brandan Bidois for assignment.,1
-2026-12-04,TOR,Brett Bateman,Status Change,2026-12-01,Toronto Blue Jays activated CF Brett Bateman.,1
-2026-12-04,WSH,Matt Waldron,Designated for Assignment,2026-12-01,Washington Nationals designated RHP Matt Waldron for assignment.,1
-2026-12-04,STL,César Prieto,Designated for Assignment,2026-12-01,St. Louis Cardinals designated 3B César Prieto for assignment.,1
-2026-12-04,DET,Brett Callahan,Status Change,2026-11-30,Detroit Tigers activated LF Brett Callahan.,1
-2026-12-04,ATH,Robert Stock,Status Change,2026-11-30,Athletics activated RHP Robert Stock.,1
-2026-12-04,CWS,Rikuu Nishida,Designated for Assignment,2026-11-30,Chicago White Sox designated RF Rikuu Nishida for assignment.,1
-2026-12-04,ATH,Joe Rock,Designated for Assignment,2026-11-30,Athletics designated LHP Joe Rock for assignment.,1
-2026-12-04,ATL,Rolddy Muñoz,Designated for Assignment,2026-11-30,Atlanta Braves designated RHP Rolddy Muñoz for assignment.,1
-2026-12-04,NYM,Jared Young,Status Change,2026-11-30,New York Mets activated 1B Jared Young.,1
-2026-12-04,PIT,Jacob Gonzalez,Status Change,2026-11-30,Pittsburgh Pirates activated SS Jacob Gonzalez.,1
-2026-12-04,MIA,Gary Sánchez,Status Change,2026-11-29,Miami Marlins activated C Gary Sánchez.,1
-2026-12-04,TOR,Christian Cairo,Designated for Assignment,2026-11-29,Toronto Blue Jays designated SS Christian Cairo for assignment.,1
-2026-12-04,TOR,Shawn Ross,Designated for Assignment,2026-11-29,Toronto Blue Jays designated C Shawn Ross for assignment.,1
-2026-12-04,COL,Jeff Criswell,Designated for Assignment,2026-11-29,Colorado Rockies designated RHP Jeff Criswell for assignment.,1
+2026-12-05,DET,Kevin Gausman,Status Change,2026-12-01,Detroit Tigers activated RHP Kevin Gausman.,1
+2026-12-05,LAD,Clay Holmes,Status Change,2026-12-01,Los Angeles Dodgers activated RHP Clay Holmes.,1
+2026-12-05,NYY,Bradley Hanner,Designated for Assignment,2026-12-01,New York Yankees designated RHP Bradley Hanner for assignment.,1
+2026-12-05,PHI,Gleyber Torres,Status Change,2026-12-01,Philadelphia Phillies activated 2B Gleyber Torres.,1
+2026-12-05,PIT,Tyler Callihan,Designated for Assignment,2026-12-01,Pittsburgh Pirates designated LF Tyler Callihan for assignment.,1
+2026-12-05,TBR,Jeffrey Springs,Status Change,2026-12-01,Tampa Bay Rays activated LHP Jeffrey Springs.,1
+2026-12-05,TOR,Brandon Valenzuela,Status Change,2026-12-01,Toronto Blue Jays activated C Brandon Valenzuela.,1
+2026-12-05,KCR,Myles Straw,Status Change,2026-12-01,Kansas City Royals activated CF Myles Straw.,1
+2026-12-05,CHC,Justin Dean,Designated for Assignment,2026-12-01,Chicago Cubs designated CF Justin Dean for assignment.,1
+2026-12-05,KCR,Spencer Bivens,Designated for Assignment,2026-12-01,Kansas City Royals designated RHP Spencer Bivens for assignment.,1
+2026-12-05,TOR,Charles McAdoo,Status Change,2026-12-01,Toronto Blue Jays activated 2B Charles McAdoo.,1
+2026-12-05,DET,Brenan Hanifee,Designated for Assignment,2026-12-01,Detroit Tigers designated RHP Brenan Hanifee for assignment.,1
+2026-12-05,COL,Blas Castaño,Designated for Assignment,2026-12-01,Colorado Rockies designated RHP Blas Castaño for assignment.,1
+2026-12-05,CIN,Chase Solesky,Designated for Assignment,2026-12-01,Cincinnati Reds designated RHP Chase Solesky for assignment.,1
+2026-12-05,KCR,Steven Zobac,Designated for Assignment,2026-12-01,Kansas City Royals designated RHP Steven Zobac for assignment.,1
+2026-12-05,MIN,Victor Caratini,Status Change,2026-12-01,Minnesota Twins activated C Victor Caratini.,1
+2026-12-05,PHI,Ramón Laureano,Status Change,2026-12-01,Philadelphia Phillies activated OF Ramón Laureano.,1
+2026-12-05,ATH,Carlos Cortes,Designated for Assignment,2026-12-01,Athletics designated RF Carlos Cortes for assignment.,1
+2026-12-05,KCR,Connor Thomas,Status Change,2026-12-01,Kansas City Royals activated LHP Connor Thomas.,1
+2026-12-05,MIL,Garrett Stallings,Designated for Assignment,2026-12-01,Milwaukee Brewers designated RHP Garrett Stallings for assignment.,1
+2026-12-05,ATH,Gage Jump,Status Change,2026-12-01,Athletics activated LHP Gage Jump.,1
+2026-12-05,CIN,Paxton Schultz,Designated for Assignment,2026-12-01,Cincinnati Reds designated RHP Paxton Schultz for assignment.,1
+2026-12-05,LAD,Ronan Kopp,Designated for Assignment,2026-12-01,Los Angeles Dodgers designated LHP Ronan Kopp for assignment.,1
+2026-12-05,SDP,Gage Workman,Designated for Assignment,2026-12-01,San Diego Padres designated 3B Gage Workman for assignment.,1
+2026-12-05,MIA,Brandan Bidois,Designated for Assignment,2026-12-01,Miami Marlins designated RHP Brandan Bidois for assignment.,1
+2026-12-05,TOR,Brett Bateman,Status Change,2026-12-01,Toronto Blue Jays activated CF Brett Bateman.,1
+2026-12-05,WSH,Matt Waldron,Designated for Assignment,2026-12-01,Washington Nationals designated RHP Matt Waldron for assignment.,1
+2026-12-05,STL,César Prieto,Designated for Assignment,2026-12-01,St. Louis Cardinals designated 3B César Prieto for assignment.,1
+2026-12-05,DET,Brett Callahan,Status Change,2026-11-30,Detroit Tigers activated LF Brett Callahan.,1
+2026-12-05,ATH,Robert Stock,Status Change,2026-11-30,Athletics activated RHP Robert Stock.,1
+2026-12-05,CWS,Rikuu Nishida,Designated for Assignment,2026-11-30,Chicago White Sox designated RF Rikuu Nishida for assignment.,1
+2026-12-05,ATH,Joe Rock,Designated for Assignment,2026-11-30,Athletics designated LHP Joe Rock for assignment.,1
+2026-12-05,ATL,Rolddy Muñoz,Designated for Assignment,2026-11-30,Atlanta Braves designated RHP Rolddy Muñoz for assignment.,1
+2026-12-05,NYM,Jared Young,Status Change,2026-11-30,New York Mets activated 1B Jared Young.,1
+2026-12-05,PIT,Jacob Gonzalez,Status Change,2026-11-30,Pittsburgh Pirates activated SS Jacob Gonzalez.,1
