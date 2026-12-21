@@ -1,3 +1,3 @@
-Final: 58 ok, 0 failed (of 58 total)
+Final: 59 ok, 0 failed (of 59 total)
 Total pitch rows: 862083
 Unique (team,hand) buckets: 60
